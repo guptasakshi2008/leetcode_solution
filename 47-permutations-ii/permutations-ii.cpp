@@ -7,7 +7,7 @@ public:
         }
          unordered_set<int> seen;
             for(int i=idx;i<nums.size();i++){
-              if (seen.count(nums[i])){ 
+              if (seen.find(nums[i])!=seen.end()){ 
                 continue;
               }  
             seen.insert(nums[i]);
