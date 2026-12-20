@@ -17,16 +17,11 @@ public:
                 count++;
             }
             for(int i=ecol-1;i>=scol;i--){
-                if(srow==erow){
-                    continue;
-                }
                 mat[erow][i]=count;
                 count++;
             }
             for(int i=erow-1;i>=srow+1;i--){
-                if(scol==ecol){
-                    continue;
-                }
+             
                 mat[i][scol]=count;
                 count++;
             }
