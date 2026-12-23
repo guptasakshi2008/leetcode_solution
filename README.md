@@ -21,5 +21,14 @@
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
