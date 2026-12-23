@@ -28,6 +28,7 @@
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0485-max-consecutive-ones](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
+| [1470-shuffle-the-array](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1470-shuffle-the-array) |
 ## Dynamic Programming
 |  |
 | ------- |
