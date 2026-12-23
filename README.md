@@ -9,6 +9,7 @@
 ## String
 |  |
 | ------- |
+| [0038-count-and-say](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 ## Bit Manipulation
 |  |
