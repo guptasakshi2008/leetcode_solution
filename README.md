@@ -26,6 +26,7 @@
 | [0040-combination-sum-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
+| [0485-max-consecutive-ones](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
 ## Dynamic Programming
 |  |
