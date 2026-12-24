@@ -9,6 +9,7 @@
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0038-count-and-say](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 ## Bit Manipulation
@@ -35,6 +36,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
 ## Greedy
 |  |
@@ -53,4 +55,8 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
