@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
+| [0014-longest-common-prefix](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0014-longest-common-prefix) |
 | [0038-count-and-say](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 ## Bit Manipulation
@@ -25,6 +26,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0014-longest-common-prefix) |
 | [0039-combination-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
@@ -59,4 +61,8 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
