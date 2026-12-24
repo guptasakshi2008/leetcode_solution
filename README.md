@@ -11,6 +11,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0014-longest-common-prefix) |
+| [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 ## Bit Manipulation
@@ -39,6 +40,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
+| [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
 ## Greedy
 |  |
@@ -65,4 +67,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0014-longest-common-prefix) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
