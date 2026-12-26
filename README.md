@@ -6,6 +6,7 @@
 | ------- |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0069-sqrtx) |
 ## String
 |  |
 | ------- |
@@ -85,4 +86,12 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
