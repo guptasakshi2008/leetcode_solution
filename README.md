@@ -110,4 +110,8 @@
 | ------- |
 | [0063-unique-paths-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
