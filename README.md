@@ -33,6 +33,7 @@
 | [0039-combination-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0485-max-consecutive-ones](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0485-max-consecutive-ones) |
@@ -47,6 +48,7 @@
 | [0010-regular-expression-matching](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0010-regular-expression-matching) |
 | [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
+| [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -99,4 +101,8 @@
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+## Matrix
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
