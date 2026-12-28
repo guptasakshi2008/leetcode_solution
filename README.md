@@ -22,6 +22,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
+| [0137-single-number-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0137-single-number-ii) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
 ## Simulation
 |  |
@@ -42,6 +43,7 @@
 | [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0137-single-number-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
