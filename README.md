@@ -89,6 +89,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+| [0145-binary-tree-postorder-traversal](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1441-build-an-array-with-stack-operations) |
 ## Bracket Sequences
@@ -124,4 +125,16 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0056-merge-intervals) |
+## Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0145-binary-tree-postorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0145-binary-tree-postorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
