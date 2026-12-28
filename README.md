@@ -35,6 +35,7 @@
 | [0039-combination-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0040-combination-sum-ii) |
 | [0055-jump-game](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
@@ -70,6 +71,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0056-merge-intervals) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Recursion
@@ -114,4 +116,8 @@
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
