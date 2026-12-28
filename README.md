@@ -8,6 +8,7 @@
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 ## String
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | [0064-minimum-path-sum](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0485-max-consecutive-ones](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -87,6 +89,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1441-build-an-array-with-stack-operations) |
 ## Bracket Sequences
 |  |
