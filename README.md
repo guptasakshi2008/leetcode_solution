@@ -9,6 +9,7 @@
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0150-evaluate-reverse-polish-notation) |
+| [3894-traffic-signal-color](https://github.com/guptasakshi2008/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -17,6 +18,7 @@
 | [0032-longest-valid-parentheses](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0038-count-and-say) |
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/guptasakshi2008/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -30,6 +32,7 @@
 | [0067-add-binary](https://github.com/guptasakshi2008/leetcode_solution/tree/master/0067-add-binary) |
 | [1441-build-an-array-with-stack-operations](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/guptasakshi2008/leetcode_solution/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/guptasakshi2008/leetcode_solution/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
